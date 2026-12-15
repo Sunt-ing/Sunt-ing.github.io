@@ -25,24 +25,36 @@
       <h2 id="publications-title">Publications</h2>
       <div>
 
-        <article class="paper-card">
+        <!-- Keep publications in descending order of arXiv v1 submission date (UTC). -->
+        <article class="paper-card" data-arxiv-id="2612.21875" data-arxiv-v1="2026-12-14">
           <div class="paper-header">
-            <span class="badge-venue">Nature 2026</span>
+            <span class="badge-venue">arXiv 2026</span>
           </div>
-          <h3><a href="https://www.nature.com/articles/s41586-025-09962-4">A Benchmark of Expert-Level Academic Questions to Assess AI Capabilities</a></h3>
-          <p class="authors">Center for AI Safety, Scale AI, and HLE Consortium (including <strong>Ting Sun</strong>)</p>
+          <h3><a href="https://arxiv.org/abs/2612.21875">IterSim: Rethinking Training Simulation in the Agent Era</a></h3>
+          <p class="authors">Yanru Li*, <strong>Ting Sun</strong>*, Xiaojie Huang, Zeyu Li, Junfeng Lin, Zongle Huang, Xingyi Li, Zhehao Lin, Guangrong He, ChonLam Lao, Mingyu Gao (*Equal contribution)</p>
           <p class="description">
-            The global gold-standard benchmark probing expert-level academic reasoning across frontier models. Contributed 40 accepted questions that stumped all leading models tested at release.
+            IterSim uses one GPU to predict how kernel changes affect distributed training. Across 35 configurations on 32–256 H200 GPUs, its mean absolute percentage error was 1.75% for step time and 0.66% for peak memory.
           </p>
           <div class="paper-footer">
-            <a href="https://www.nature.com/articles/s41586-025-09962-4">Paper</a>
-            <a href="https://lastexam.ai/">Project</a>
-            <span class="badge-adoption">Adopted by OpenAI, Anthropic, Google DeepMind, Meta, and xAI</span>
+            <a href="https://arxiv.org/pdf/2612.21875">Paper</a>
           </div>
         </article>
 
+        <article class="paper-card" data-arxiv-id="2612.18018" data-arxiv-v1="2026-12-11">
+          <div class="paper-header">
+            <span class="badge-venue">arXiv 2026</span>
+          </div>
+          <h3><a href="https://arxiv.org/abs/2612.18018">No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference</a></h3>
+          <p class="authors"><strong>Ting Sun</strong>, Yixuan Qiu, Yanru Li, Quzhe Huang, Miaolei Zhang, Guangrong He, Xupeng Miao, ChonLam Lao</p>
+          <p class="description">
+            InferGen automatically derives incremental inference and cache management from a model’s PyTorch forward pass. It matched native vLLM throughput on average across the supported models tested.
+          </p>
+          <div class="paper-footer">
+            <a href="https://arxiv.org/pdf/2612.18018">Paper</a>
+          </div>
+        </article>
 
-        <article class="paper-card">
+        <article class="paper-card" data-arxiv-id="2606.05405" data-arxiv-v1="2026-06-03">
           <div class="paper-header">
             <span class="badge-venue">NeurIPS 2026</span>
           </div>
@@ -60,23 +72,7 @@
           </div>
         </article>
 
-
-        <article class="paper-card">
-          <div class="paper-header">
-            <span class="badge-venue">arXiv 2026</span>
-          </div>
-          <h3><a href="https://arxiv.org/abs/2612.18018">No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference</a></h3>
-          <p class="authors"><strong>Ting Sun</strong>, Yixuan Qiu, Yanru Li, Quzhe Huang, Miaolei Zhang, Guangrong He, Xupeng Miao, ChonLam Lao</p>
-          <p class="description">
-            InferGen automatically derives incremental inference and cache management from a model’s PyTorch forward pass. It matched native vLLM throughput on average across the supported models tested.
-          </p>
-          <div class="paper-footer">
-            <a href="https://arxiv.org/pdf/2612.18018">Paper</a>
-          </div>
-        </article>
-
-
-        <article class="paper-card">
+        <article class="paper-card" data-arxiv-id="2605.09994" data-arxiv-v1="2026-05-11">
           <div class="paper-header">
             <span class="badge-venue">arXiv 2026</span>
           </div>
@@ -91,8 +87,7 @@
           </div>
         </article>
 
-
-        <article class="paper-card">
+        <article class="paper-card" data-arxiv-id="2605.07442" data-arxiv-v1="2026-05-08">
           <div class="paper-header">
             <span class="badge-venue">arXiv 2026</span>
           </div>
@@ -106,8 +101,51 @@
           </div>
         </article>
 
+        <article class="paper-card" data-arxiv-id="2506.23667" data-arxiv-v1="2025-06-30">
+          <div class="paper-header">
+            <span class="badge-venue">arXiv 2025</span>
+          </div>
+          <h3><a href="https://arxiv.org/abs/2506.23667">L0: Reinforcement Learning to Become General Agents</a></h3>
+          <p class="authors">Junjie Zhang, Jingyi Xi, Zhuoyang Song, Junyu Lu, Yuhua Ke, <strong>Ting Sun</strong>, Yukun Yang, Jiaxing Zhang, Songxin Zhang, Zejian Xie</p>
+          <p class="description">
+            End-to-end RL training framework for autonomous agents executing in persistent Python loops (NB-Agent), boosting SimpleQA factuality from 30% to 80%.
+          </p>
+          <div class="paper-footer">
+            <a href="https://arxiv.org/abs/2506.23667">Paper</a>
+          </div>
+        </article>
 
-        <article class="paper-card">
+        <article class="paper-card" data-arxiv-id="2502.11417" data-arxiv-v1="2025-02-17">
+          <div class="paper-header">
+            <span class="badge-venue">ACL 2025</span>
+          </div>
+          <h3><a href="https://aclanthology.org/2025.findings-acl.734/">DiSCo: Device-Server Collaborative LLM-Based Text Streaming Services</a></h3>
+          <p class="authors"><strong>Ting Sun</strong>, Penghan Wang, and Fan Lai</p>
+          <p class="description">
+            Device-server collaborative streaming inference optimizing time-to-first-token (TTFT) via cost-constrained request dispatching and token-level migration.
+          </p>
+          <div class="paper-footer">
+            <a href="https://aclanthology.org/2025.findings-acl.734/">Paper</a>
+          </div>
+        </article>
+
+        <article class="paper-card" data-arxiv-id="2501.14249" data-arxiv-v1="2025-01-24">
+          <div class="paper-header">
+            <span class="badge-venue">Nature 2026</span>
+          </div>
+          <h3><a href="https://www.nature.com/articles/s41586-025-09962-4">A Benchmark of Expert-Level Academic Questions to Assess AI Capabilities</a></h3>
+          <p class="authors">Center for AI Safety, Scale AI, and HLE Consortium (including <strong>Ting Sun</strong>)</p>
+          <p class="description">
+            The global gold-standard benchmark probing expert-level academic reasoning across frontier models. Contributed 40 accepted questions that stumped all leading models tested at release.
+          </p>
+          <div class="paper-footer">
+            <a href="https://www.nature.com/articles/s41586-025-09962-4">Paper</a>
+            <a href="https://lastexam.ai/">Project</a>
+            <span class="badge-adoption">Adopted by OpenAI, Anthropic, Google DeepMind, Meta, and xAI</span>
+          </div>
+        </article>
+
+        <article class="paper-card" data-arxiv-id="2501.14808" data-arxiv-v1="2025-01-15">
           <div class="paper-header">
             <span class="badge-venue">NeurIPS 2025</span>
           </div>
@@ -122,38 +160,7 @@
           </div>
         </article>
 
-
-        <article class="paper-card">
-          <div class="paper-header">
-            <span class="badge-venue">ACL 2025</span>
-          </div>
-          <h3><a href="https://aclanthology.org/2025.findings-acl.734/">DiSCo: Device-Server Collaborative LLM-Based Text Streaming Services</a></h3>
-          <p class="authors"><strong>Ting Sun</strong>, Penghan Wang, and Fan Lai</p>
-          <p class="description">
-            Device-server collaborative streaming inference optimizing time-to-first-token (TTFT) via cost-constrained request dispatching and token-level migration.
-          </p>
-          <div class="paper-footer">
-            <a href="https://aclanthology.org/2025.findings-acl.734/">Paper</a>
-          </div>
-        </article>
-
-
-        <article class="paper-card">
-          <div class="paper-header">
-            <span class="badge-venue">arXiv 2025</span>
-          </div>
-          <h3><a href="https://arxiv.org/abs/2506.23667">L0: Reinforcement Learning to Become General Agents</a></h3>
-          <p class="authors">Junjie Zhang, Jingyi Xi, Zhuoyang Song, Junyu Lu, Yuhua Ke, <strong>Ting Sun</strong>, Yukun Yang, Jiaxing Zhang, Songxin Zhang, Zejian Xie</p>
-          <p class="description">
-            End-to-end RL training framework for autonomous agents executing in persistent Python loops (NB-Agent), boosting SimpleQA factuality from 30% to 80%.
-          </p>
-          <div class="paper-footer">
-            <a href="https://arxiv.org/abs/2506.23667">Paper</a>
-          </div>
-        </article>
-
-
-        <article class="paper-card">
+        <article class="paper-card" data-arxiv-id="2406.12975" data-arxiv-v1="2024-06-18">
           <div class="paper-header">
             <span class="badge-venue">EMNLP 2024</span>
           </div>
