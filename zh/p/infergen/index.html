@@ -69,7 +69,7 @@ def step(self, x_t, state):
 <p>后面又把 HF 上全部 183 个 causal 架构族都扫通了，顺手把编译耗时压了下来，接入了 vLLM、SGLang 和 Transformers 后端。跑完评测，在没有原生引擎支持的新模型上，相比编译后的全序列重算，吞吐最高提升了 789.1 倍（相比手写串行增量 decoder 最高也快了 78.0 倍）；在已有支持的成熟模型上，自动推导出的执行计划不仅直接 1:1 打平了手写 vLLM（几何平均 1.00x），在 LFM2-2.6B 这种混合架构上甚至反超了原生 SGLang 9%～18%。上面这些还只是论文里的数字，写完论文之后我又给原生后端补上了 Rust single-table scheduler、single packed pinned H2D，以及基于 Rust Radix Cache 的 on-GPU prefix snapshot pool 和 COW，整个后端跑得又快了不少。</p>
 <p><img alt="无原生引擎支持的新模型端到端吞吐对比" src="/assets/infergen/e2e_new.png" /></p>
 <p><img alt="6 个异构成熟大模型上 InferGen 与原生 vLLM 吞吐对比" src="/assets/infergen/e2e_native.png" /></p>
-<p>系统跑通后开始打磨论文。苗旭鹏老师（<a href="https://zhuanlan.zhihu.com/people/miao-xu-peng">@Hsword</a>）在编译和推理系统上经验丰富，确保整篇文章始终“风筝不断线”；刘俊林老师深度参与了整篇写作，写出来的 Introduction、Background 和 Motivation 完全是艺术品；邱怡轩老师则反复通读全文，抠出了各种藏得很深的问题。</p>
+<p>系统跑通后开始打磨论文。<a href="https://hsword.github.io/">苗旭鹏老师</a>在编译和推理系统上经验丰富，确保整篇文章始终“风筝不断线”；刘俊林老师深度参与了整篇写作，写出来的 Introduction、Background 和 Motivation 完全是艺术品；邱怡轩老师则反复通读全文，抠出了各种藏得很深的问题。</p>
 <p>在这个过程里，我们也渐渐理清了背后的矛盾，发现推理在模型研发中日益重要。预训练探索期，人和 agents 每天都在训魔改新变体，训完马上要跑生成式评测；到了 RL 后训练，推理直接卡在训练循环里采 rollout，没推理支持连后训练都启动不了；再到发布侧，除了大厂旗舰能靠提前几周联调拿到 Day-0 支持，像 Differential Transformer、Looped Transformer 这类新架构根本排不上队，甚至 Ouro 这种曾被支持过的模型也会因为维护成本被引擎主线删掉。</p>
 <p>我们把这种“拿到一份新模型代码和权重，手头没有现成引擎适配，但立刻就要跑起正确高效推理”的刚需，定义成了 ad hoc inference。名字的灵感来自我本科时学的 ad hoc network 以及四年前读过的 ad hoc transaction。</p>
 <p>我渐渐领会到，推理世界似乎分成阴阳两极：一头是 DeepInfer 这种极致特化引擎，把主流模型优化到极致，将所有人拖入了 benchmark war 里；另一头就是 ad hoc inference，负责稳住全局的长尾架构与日常探索，让模型能有基本的推理能力。过去 vLLM 和 SGLang 想靠人力同时扛住这两头，结果一直被这两种相反的张力来回撕扯，为了腾出精力应付主流模型，既无法支持所有模型，也对冷门模型的 PR 漠不关心，还不断从支持列表里删除 Ouro 等“小众”模型。</p>
