@@ -8,7 +8,7 @@ We just put **InferGen** on arXiv (*No More Engine Support Required: Turning Any
 
 A few months ago, Quzhe asked if our eval infra could automatically onboard new model architectures out of the box. Guangrong and I doubted it: who writes decode, KV caches, and custom kernels for experimental models, and who catches bugs in agent-generated kernels?
 
-I looked into GPU kernel verification myself until SentryWard, TensorLean, TensorRace, Volta, and RESOLVE started landing. Compute verification was getting crowded, while the data side of inference remained untouched.
+Earlier tools like Volta and RESOLVE still fell short for real production kernels, so I started looking into GPU kernel verification myself. Then CMU's Catalyst group released SentryWard, followed quickly by TensorRace and TensorLean. Compute verification was filling up fast, while the data side of inference remained untouched.
 
 Around the same time, I got curious about how architecture changes affect the relationship between pre-training loss and downstream benchmark performance. Plenty of people study data mixtures or training stages, but far fewer study architecture sweeps. So I took Keller Jordan's Modded-NanoGPT and trained a pile of variants myself. Many of them drove pre-training loss down fast while behaving very differently downstream.
 
@@ -88,11 +88,11 @@ The production scheduling, fault tolerance, and ecosystem inside vLLM and SGLang
 3. Lianmin Zheng et al., *SGLang: Efficient Execution of Structured Language Model Programs* (NeurIPS 2024): [https://arxiv.org/abs/2312.07104](https://arxiv.org/abs/2312.07104)
 4. Wanchao Liang et al., *TorchTitan: One-Stop PyTorch Native Solution for Production Ready LLM Pretraining* (ICLR 2025): [https://arxiv.org/abs/2410.06511](https://arxiv.org/abs/2410.06511)
 5. Mohammad Shoeybi et al., *Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism*: [https://arxiv.org/abs/1909.08053](https://arxiv.org/abs/1909.08053)
-6. Mengdi Wu et al., *SentryWard: Formal Verification of Warp-Specialized GPU Kernels*: [https://arxiv.org/abs/2611.33817](https://arxiv.org/abs/2611.33817)
-7. Wei Qiang et al., *TensorLean: Formal Verification of Production GPU Kernels*: [https://arxiv.org/abs/2612.05654](https://arxiv.org/abs/2612.05654)
-8. Ganxiang Yang et al., *TensorRace: Verifying Data-Race Freedom of Modern GPU Kernels*: [https://arxiv.org/abs/2612.03145](https://arxiv.org/abs/2612.03145)
-9. Benjamin Driscoll et al., *Equivalence Checking of ML GPU Kernels* (Volta): [https://arxiv.org/abs/2511.12638](https://arxiv.org/abs/2511.12638)
-10. Sebastian Burckhardt et al., *RESOLVE: Language-Agnostic Validation of GPU Kernels Through Testing, Reduction, and Proof*: [https://arxiv.org/abs/2610.05683](https://arxiv.org/abs/2610.05683)
+6. Benjamin Driscoll et al., *Equivalence Checking of ML GPU Kernels* (Volta): [https://arxiv.org/abs/2511.12638](https://arxiv.org/abs/2511.12638)
+7. Sebastian Burckhardt et al., *RESOLVE: Language-Agnostic Validation of GPU Kernels Through Testing, Reduction, and Proof*: [https://arxiv.org/abs/2610.05683](https://arxiv.org/abs/2610.05683)
+8. Mengdi Wu et al., *SentryWard: Formal Verification of Warp-Specialized GPU Kernels*: [https://arxiv.org/abs/2611.33817](https://arxiv.org/abs/2611.33817)
+9. Ganxiang Yang et al., *TensorRace: Verifying Data-Race Freedom of Modern GPU Kernels*: [https://arxiv.org/abs/2612.03145](https://arxiv.org/abs/2612.03145)
+10. Wei Qiang et al., *TensorLean: Formal Verification of Production GPU Kernels*: [https://arxiv.org/abs/2612.05654](https://arxiv.org/abs/2612.05654)
 11. Keller Jordan et al., *modded-nanogpt: Speedrunning the NanoGPT Baseline*: [https://github.com/KellerJordan/modded-nanogpt](https://github.com/KellerJordan/modded-nanogpt)
 12. Mihai Budiu et al., *DBSP: Automatic Incremental View Maintenance for Rich Query Languages* (VLDB 2023): [https://arxiv.org/abs/2203.16684](https://arxiv.org/abs/2203.16684)
 13. Jon Gjengset et al., *Noria: dynamic, partially-stateful data-flow for high-performance web applications* (OSDI 2018): [https://www.usenix.org/conference/osdi18/presentation/gjengset](https://www.usenix.org/conference/osdi18/presentation/gjengset)

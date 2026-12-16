@@ -2,10 +2,10 @@
   {
     "slug": "infergen",
     "date": "2026-12-16",
-    "source": null,
+    "source": "https://zhuanlan.zhihu.com/p/2116506268491846632",
     "paper": "https://arxiv.org/abs/2612.18018",
     "zh": {
-      "title": "我们把任意 PyTorch 模型自动变成了高速推理系统",
+      "title": "推理引擎已死：把任意 PyTorch 模型自动变成高速推理系统",
       "description": "InferGen 背后的想法与工程：把未修改的 PyTorch forward 自动编译成批到流的增量推理执行计划，30 秒打平原生 vLLM。",
       "category": "系统论文"
     },
