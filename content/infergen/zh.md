@@ -87,7 +87,7 @@ def step(self, x_t, state):
 
 ![6 个异构成熟大模型上 InferGen 与原生 vLLM 吞吐对比](/assets/infergen/e2e_native.png)
 
-系统跑通后开始打磨论文。[苗旭鹏老师](https://hsword.github.io/)在编译和推理系统上经验丰富，确保整篇文章始终“风筝不断线”；刘俊林老师深度参与了整篇写作，写出来的 Introduction、Background 和 Motivation 完全是艺术品；邱怡轩老师则反复通读全文，抠出了各种藏得很深的问题。
+系统跑通后开始打磨论文。苗旭鹏老师在编译和推理系统上经验丰富，确保整篇文章始终“风筝不断线”；刘俊林老师深度参与了整篇写作，写出来的 Introduction、Background 和 Motivation 完全是艺术品；邱怡轩老师则反复通读全文，抠出了各种藏得很深的问题。
 
 在这个过程里，我们也渐渐理清了背后的矛盾，发现推理在模型研发中日益重要。预训练探索期，人和 agents 每天都在训魔改新变体，训完马上要跑生成式评测；到了 RL 后训练，推理直接卡在训练循环里采 rollout，没推理支持连后训练都启动不了；再到发布侧，除了大厂旗舰能靠提前几周联调拿到 Day-0 支持，像 Differential Transformer、Looped Transformer 这类新架构根本排不上队，甚至 Ouro 这种曾被支持过的模型也会因为维护成本被引擎主线删掉。
 
