@@ -36,7 +36,7 @@
             A single-GPU distributed training simulator built to continuously evaluate evolving training systems across both configurations and implementation changes. Across 35 configurations on 32–256 H200 GPUs, it achieves 1.75% step-time and 0.66% peak-memory MAPE with 126× fewer GPU-hours, and accelerates agent-driven optimization by 7.24×.
           </p>
           <div class="paper-footer">
-            <a href="https://arxiv.org/pdf/2612.21875">Paper</a>
+            <a href="https://arxiv.org/abs/2612.21875">Paper</a>
           </div>
         </article>
 
@@ -47,10 +47,10 @@
           <h3><a href="https://arxiv.org/abs/2612.18018">No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference</a></h3>
           <p class="authors"><strong>Ting Sun</strong>, Yixuan Qiu, Yanru Li, Quzhe Huang, Miaolei Zhang, Guangrong He, Xupeng Miao, ChonLam Lao</p>
           <p class="description">
-            InferGen automatically derives incremental inference and cache management from a model’s PyTorch forward pass. It matched native vLLM throughput on average across the supported models tested.
+            Compiles an unmodified PyTorch training forward pass into fast incremental inference in under 30 seconds across vLLM, SGLang, and Transformers. Matches native vLLM throughput on average and delivers up to 789.1× speedup on unsupported architectures.
           </p>
           <div class="paper-footer">
-            <a href="https://arxiv.org/pdf/2612.18018">Paper</a>
+            <a href="https://arxiv.org/abs/2612.18018">Paper</a>
             <a href="https://mp.weixin.qq.com/s/3IcqcI4E2IjyYdZX214siA">Media Coverage (NeuralTalk)</a>
           </div>
         </article>
@@ -62,7 +62,7 @@
           <h3><a href="https://arxiv.org/abs/2606.05405">Agents’ Last Exam</a></h3>
           <p class="authors">ALE Consortium (including <strong>Ting Sun</strong>)</p>
           <p class="description">
-            The headline benchmark evaluating autonomous coding and reasoning agents across 55 professional subdomains with ground-truth execution checks.
+            Benchmark of 1K+ long-horizon, economically valuable real-world tasks built with 250+ experts across 55 professional subfields with verifiable outcomes. On the hardest tier, frontier agents still average under 1% full pass rate.
           </p>
           <div class="paper-footer">
             <a href="https://arxiv.org/abs/2606.05405">Paper</a>
@@ -80,7 +80,7 @@
           <h3><a href="https://arxiv.org/abs/2605.09994">BatchWeave: A Consistent Object-Store-Native Data Plane for Large Foundation Model Training</a></h3>
           <p class="authors"><strong>Ting Sun</strong>, Junjie Zhang, Xiao Yan, Songxin Zhang, Zhuoyang Song, Jingyi Xi, Zunyao Mao, Bingyi Jing, Jiaxing Zhang, Zejian Xie</p>
           <p class="description">
-            A brokerless training data plane providing transactional global batches, decentralized adaptive commits, and end-to-end exactly-once semantics without ingestion bottlenecks.
+            Brokerless, object-store-native data plane with transactional global batches, decentralized adaptive commits, and exactly-once recovery. Outperforms both colocated dataloaders and Apache Kafka in throughput with lower read latency and full failure isolation.
           </p>
           <div class="paper-footer">
             <a href="https://arxiv.org/abs/2605.09994">Paper</a>
@@ -95,7 +95,7 @@
           <h3><a href="https://arxiv.org/abs/2605.07442">GameGen-Verifier: Parallel Keypoint-Based Verification for LLM-Generated Games via Runtime State Injection</a></h3>
           <p class="authors">Chaobo Jia*, Ruipeng Wan*, <strong>Ting Sun</strong>*, Weihao Tan, Borui Wan, Yuxuan Tong, Guangming Sheng, Hong Xu (*Equal contribution)</p>
           <p class="description">
-            Parallel keypoint-based automated verification for LLM-generated interactive environments via runtime state injection and bounded execution. Guided project as senior member.
+            Decomposes game specs into parallel verification units that inject runtime state for bounded checks, replacing fragile open-ended gameplay. Achieves up to 92.2% human agreement (vs. 58.8% for Agent-as-a-Verifier) while running up to 16.6× faster.
           </p>
           <div class="paper-footer">
             <a href="https://arxiv.org/abs/2605.07442">Paper</a>
@@ -109,10 +109,11 @@
           <h3><a href="https://arxiv.org/abs/2506.23667">L0: Reinforcement Learning to Become General Agents</a></h3>
           <p class="authors">Junjie Zhang, Jingyi Xi, Zhuoyang Song, Junyu Lu, Yuhua Ke, <strong>Ting Sun</strong>, Yukun Yang, Jiaxing Zhang, Songxin Zhang, Zejian Xie</p>
           <p class="description">
-            End-to-end RL training framework for autonomous agents executing in persistent Python loops (NB-Agent), boosting SimpleQA factuality from 30% to 80%.
+            Scalable end-to-end RLVR training pipeline and code-as-action REPL scaffold (NB-Agent) for multi-turn autonomous agents. On Qwen2.5-7B-Instruct, pure RL boosts SimpleQA from 30% to 80% and HotpotQA from 22% to 41%.
           </p>
           <div class="paper-footer">
             <a href="https://arxiv.org/abs/2506.23667">Paper</a>
+            <a href="https://github.com/cmriat/l0">Code</a>
             <a href="https://mp.weixin.qq.com/s/0kvYCLAJArY769IxGVD3UA">Media Coverage (QbitAI)</a>
           </div>
         </article>
@@ -124,7 +125,7 @@
           <h3><a href="https://aclanthology.org/2025.findings-acl.734/">DiSCo: Device-Server Collaborative LLM-Based Text Streaming Services</a></h3>
           <p class="authors"><strong>Ting Sun</strong>, Penghan Wang, and Fan Lai</p>
           <p class="description">
-            Device-server collaborative streaming inference optimizing time-to-first-token (TTFT) via cost-constrained request dispatching and token-level migration.
+            Cost-aware scheduler that dynamically dispatches requests and migrates generation at token granularity between on-device and server LLMs. Cuts tail TTFT by 11–52% and serving cost by up to 84% across GPT, DeepSeek, and LLaMA3 workloads.
           </p>
           <div class="paper-footer">
             <a href="https://aclanthology.org/2025.findings-acl.734/">Paper</a>
@@ -138,7 +139,7 @@
           <h3><a href="https://www.nature.com/articles/s41586-025-09962-4">A Benchmark of Expert-Level Academic Questions to Assess AI Capabilities</a></h3>
           <p class="authors">Center for AI Safety, Scale AI, and HLE Consortium (including <strong>Ting Sun</strong>)</p>
           <p class="description">
-            The global gold-standard benchmark probing expert-level academic reasoning across frontier models. Contributed 40 accepted questions that stumped all leading models tested at release.
+            Humanity’s Last Exam (HLE), a 2,500-question multimodal benchmark at the frontier of human knowledge across dozens of academic subjects. Contributed 40 accepted questions that stumped all frontier models at release.
           </p>
           <div class="paper-footer">
             <a href="https://www.nature.com/articles/s41586-025-09962-4">Paper</a>
@@ -154,7 +155,7 @@
           <h3><a href="https://arxiv.org/abs/2501.14808">HyGen: Efficient LLM Serving via Elastic Online-Offline Request Co-location</a></h3>
           <p class="authors"><strong>Ting Sun</strong>*, Penghan Wang*, and Fan Lai (*Equal contribution)</p>
           <p class="description">
-            SLO-aware request co-location recovering idle serving cycles for up to 5.84× offline throughput gains without latency violations.
+            Interference-aware request co-location recovering idle serving cycles for up to 5.84× offline throughput gains without latency SLO violations.
           </p>
           <div class="paper-footer">
             <a href="https://arxiv.org/abs/2501.14808">Paper</a>
@@ -173,6 +174,7 @@
           </p>
           <div class="paper-footer">
             <a href="https://aclanthology.org/2024.emnlp-main.98/">Paper</a>
+            <a href="https://github.com/xz-liu/SHIELD">Code</a>
           </div>
         </article>
       </div>
